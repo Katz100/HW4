@@ -1,0 +1,24 @@
+<div id="heading">
+    <h3>CS Topics</h3>
+    <nav>
+        <a href="/" class="<%= currentPage === 'home' ? 'current-page' : '' %>">
+            Mobile Apps
+        </a>
+
+        <a class="<%= currentPage ==='ios' ? 'current-page' : '' %>" href="/ios-android">
+            iOS/Android
+        </a>
+
+        <a href="/sdk" class="<%= currentPage === 'sdk' ? 'current-page' : '' %>">
+            Mobile SDKs
+        </a>
+
+        <a href="/arch" class="<%= currentPage === 'arch' ? 'current-page' : '' %>">
+            Architecture
+        </a>
+
+        <a href="/design" class="<%= currentPage === 'design' ? 'current-page' : '' %>">
+            Designs
+        </a>
+    </nav>
+</div>

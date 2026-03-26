@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <%- include('partials/header.ejs') %>
+</head>
+
+<body>
+    <%- include('partials/nav.ejs') %>
+
+        <main>
+            <br>
+            <h1 class="title-text">Mobile SDKs</h1>
+            <figure class="figure d-flex justify-content-center">
+                <img class="figure-img img-fluid rounded" src="img/tools.png" alt="android and ios">
+            </figure>
+
+            <details>
+                <summary>What is an SDK?</summary>
+                <div class="summary-content">
+                    <p>
+                        An SDK (Software Development Kit) is a collection of tools, libraries, documentation, and APIs
+                        that help
+                        developers build applications for a platform. Mobile SDKs provide access to device features like
+                        the
+                        camera, GPS, sensors, notifications, and storage.
+                    </p>
+                </div>
+            </details>
+
+            <details>
+                <summary>Examples</summary>
+                <div class="summary-content">
+                    <ul>
+                        <li><strong>iOS SDK:</strong> Includes SwiftUI/UIKit, networking, Core Data, and device APIs.
+                        </li>
+                        <li><strong>Android SDK:</strong> Includes Jetpack libraries, Compose, Activities/Intents, and
+                            device APIs.</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details>
+                <summary>Sources</summary>
+                <div class="summary-content">
+                    <ul>
+                        <li><a class="source" href="https://developer.android.com/guide/components/fundamentals">Android
+                                Fundamentals</a></li>
+                        <li><a class="source" href="https://developer.apple.com/documentation">Apple Documentation</a>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+        </main>
+        <%- include('partials/footer.ejs') %>
+</body>
+
+</html>

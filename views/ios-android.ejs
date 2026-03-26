@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <%- include('partials/header.ejs') %>
+</head>
+
+<body>
+    <%- include('partials/nav.ejs') %>
+
+        <main>
+            <br>
+            <h1 class="title-text">iOS And Android</h1>
+            <figure class="figure d-flex justify-content-center">
+                <img class="figure-img img-fluid rounded" src="img/androidandios.png" alt="android and ios">
+            </figure>
+
+            <details>
+                <summary>Overview</summary>
+                <div class="summary-content">
+                    <p>iOS and Android are the two dominant mobile operating systems in the world.
+                        Together, they power billions of smartphones and tablets.
+                        Each platform provides its own development tools, programming languages, design standards,
+                        and distribution models.
+                    </p>
+                </div>
+            </details>
+
+            <details>
+                <summary>What is iOS?</summary>
+                <div class="summary-content">
+                    <p>iOS is Apple’s proprietary mobile operating system used on devices such as:</p>
+
+                    <ul>
+                        <li>iPhone</li>
+                        <li>iPad</li>
+                        <li>iPod Touch</li>
+                    </ul>
+
+                    <p>Apple tightly controls both hardware and software, creating a highly optimized and secure
+                        ecosystem.
+                    </p>
+                </div>
+            </details>
+
+            <details>
+                <summary>What is Android?</summary>
+                <div class="summary-content">
+                    <p>Android is an open-source mobile operating system developed by Google. It runs on devices
+                        manufactured
+                        by companies such as:</p>
+
+                    <ul>
+                        <li>Samsung</li>
+                        <li>Google (Pixel)</li>
+                        <li>OnePlus</li>
+                        <li>Motorola</li>
+                    </ul>
+                    <p>Android supports a wide range of hardware configurations.</p>
+                </div>
+            </details>
+
+            <div class="d-flex justify-content-center">
+                <div class="card" style="width: 18rem;">
+                    <div class="card-body">
+                        <h5 style="color: black;" class="card-title">Enter an Android version to see more info </h5>
+                        <div class="form-group">
+                            <form action="/ios-android">
+                                <label for="submit">Android Version</label>
+                                <input class="form-control" id="submit" type="text" name="androidVersion"
+                                    placeholder="Enter Android version">
+                                <br>
+                                <button class="btn btn-primary" type="submit">Submit</button>
+                            </form>
+                        </div>
+
+                        <% if (androidInfo !=null) { %>
+                            <p class="card-text" style="color: black;">
+                                Api: <%= androidInfo.api %> <br>
+                                    Semver: <%= androidInfo.semver %> <br>
+                                        Name: <%= androidInfo.name %> <br>
+                                            Version Code: <%= androidInfo.versionCode %> <br>
+                            </p>
+                            <% } %>
+                    </div>
+                </div>
+            </div>
+
+            <details>
+                <summary>Sources</summary>
+                <div class="summary-content">
+                    <ul>
+                        <li><a class="source" href="https://developer.android.com/guide/components/fundamentals">Android
+                                Fundamentals</a></li>
+                        <li><a class="source" href="https://developer.apple.com/documentation">Apple
+                                Documentation</a>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+        </main>
+        <%- include('partials/footer.ejs') %>
+</body>
+
+</html>

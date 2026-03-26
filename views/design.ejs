@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <%- include('partials/header.ejs') %>
+</head>
+
+<body>
+    <%- include('partials/nav.ejs') %>
+
+        <main>
+            <br>
+            <h1 class="title-text">Design Principles</h1>
+            <figure class="figure d-flex justify-content-center">
+                <img class="figure-img img-fluid rounded" style="width: 400px;" src="img/design.jpg" alt="designs">
+            </figure>
+
+            <details>
+                <summary>Mobile UI/UX Design Principles</summary>
+                <div class="summary-content">
+                    <p>Design plays a critical role in user engagement and retention. Mobile UI/UX focuses on usability,
+                        accessibility, and intuitive interaction.</p>
+                    <ul>
+                        <li><strong>Responsive Design:</strong> Adapts layouts to different screen sizes and
+                            orientations.</li>
+                        <li><strong>Touch-Friendly Interfaces:</strong> Buttons and gestures optimized for touch input.
+                        </li>
+                        <li><strong>Accessibility:</strong> Features like screen readers, contrast, and scalable text.
+                        </li>
+                        <li><strong>Design Guidelines:</strong> Material Design (Android) and Human Interface Guidelines
+                            (iOS).</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details>
+                <summary>Sources</summary>
+                <div class="summary-content">
+                    <ul>
+                        <li><a class="source" href="https://developer.android.com/guide/components/fundamentals">Android
+                                Fundamentals</a></li>
+                        <li><a class="source" href="https://developer.apple.com/documentation">Apple Documentation</a>
+                        </li>
+                    </ul>
+                </div>
+            </details>
+        </main>
+        <%- include('partials/footer.ejs') %>
+</body>
+
+</html>
